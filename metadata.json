@@ -1,0 +1,8 @@
+{
+  "name": "Ocean Award Certificate Maker",
+  "description": "Customize recipients, award text, ocean badges & layouts with 100% vector printable ocean award certificates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
